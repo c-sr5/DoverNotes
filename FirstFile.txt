@@ -1,0 +1,7 @@
+Hello
+all .filenames are hidden -> show hidden files 
+1.open cmd prompt
+2.navigate to the project folder
+3.initialize git->git init
+4.git status->give untracked files
+5.git add. ->add all the files
